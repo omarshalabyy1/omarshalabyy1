@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Based_in-Cairo,_Egypt-2C5364?style=for-the-badge" alt="Based in Cairo, Egypt">
+  <img src="assets/badges/based-in-cairo.svg" alt="Based in Cairo, Egypt">
 </p>
 
 <h3 align="center">Data Analytics Engineering | BI Developer</h3>
@@ -24,18 +24,18 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data_Warehousing-2563EB?style=for-the-badge" alt="Data Warehousing">
-  <img src="https://img.shields.io/badge/SQL-3B82F6?style=for-the-badge" alt="SQL">
-  <img src="https://img.shields.io/badge/Data_Modeling-1D4ED8?style=for-the-badge" alt="Data Modeling">
-  <img src="https://img.shields.io/badge/Data_Pipelines-0EA5E9?style=for-the-badge" alt="Data Pipelines">
-  <img src="https://img.shields.io/badge/ETL_%2F_ELT-0284C7?style=for-the-badge" alt="ETL / ELT">
-  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge" alt="dbt">
-  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge" alt="Apache Airflow">
-  <img src="https://img.shields.io/badge/Data_Quality-0F766E?style=for-the-badge" alt="Data Quality">
-  <img src="https://img.shields.io/badge/Power_BI-CA8A04?style=for-the-badge" alt="Power BI">
-  <img src="https://img.shields.io/badge/Data_Solutions-0EA5E9?style=for-the-badge" alt="Data Solutions">
-  <img src="https://img.shields.io/badge/Automation-D97706?style=for-the-badge" alt="Automation">
-  <img src="https://img.shields.io/badge/Supply_Chain-334155?style=for-the-badge" alt="Supply Chain">
+  <img src="assets/badges/data-warehousing.svg" alt="Data Warehousing">
+  <img src="assets/badges/sql.svg" alt="SQL">
+  <img src="assets/badges/data-modeling.svg" alt="Data Modeling">
+  <img src="assets/badges/data-pipelines.svg" alt="Data Pipelines">
+  <img src="assets/badges/etl-elt.svg" alt="ETL / ELT">
+  <img src="assets/badges/dbt.svg" alt="dbt">
+  <img src="assets/badges/apache-airflow.svg" alt="Apache Airflow">
+  <img src="assets/badges/data-quality.svg" alt="Data Quality">
+  <img src="assets/badges/power-bi.svg" alt="Power BI">
+  <img src="assets/badges/data-solutions.svg" alt="Data Solutions">
+  <img src="assets/badges/automation.svg" alt="Automation">
+  <img src="assets/badges/supply-chain.svg" alt="Supply Chain">
 </p>
 
 ## 🔍 The problem
@@ -58,12 +58,12 @@
 
 <p align="center">
   <b>Built for:</b>&nbsp;
-  <img src="https://img.shields.io/badge/Finance-1E293B?style=flat-square" alt="Finance">
-  <img src="https://img.shields.io/badge/Sales_and_e--commerce-1E293B?style=flat-square" alt="Sales and e-commerce">
-  <img src="https://img.shields.io/badge/Supply_chain_and_operations-1E293B?style=flat-square" alt="Supply chain and operations">
-  <img src="https://img.shields.io/badge/Customer_service-1E293B?style=flat-square" alt="Customer service">
-  <img src="https://img.shields.io/badge/HR-1E293B?style=flat-square" alt="HR">
-  <img src="https://img.shields.io/badge/Leadership-1E293B?style=flat-square" alt="Leadership">
+  <img src="assets/badges/finance.svg" alt="Finance">
+  <img src="assets/badges/sales-and-e-commerce.svg" alt="Sales and e-commerce">
+  <img src="assets/badges/supply-chain-and-operations.svg" alt="Supply chain and operations">
+  <img src="assets/badges/customer-service.svg" alt="Customer service">
+  <img src="assets/badges/hr.svg" alt="HR">
+  <img src="assets/badges/leadership.svg" alt="Leadership">
 </p>
 
 ## ⭐ Featured projects
